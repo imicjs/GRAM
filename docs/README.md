@@ -25,6 +25,12 @@ Dependencies are listed in `requirements.txt`. The core packages are:
 
 Note: `torch` and `torch-geometric` have platform/CUDA-specific wheels. Install PyTorch first following [pytorch.org](https://pytorch.org/get-started/locally/), then `torch-geometric` following [pytorch-geometric.readthedocs.io](https://pytorch-geometric.readthedocs.io/).
 
+Downloading TCGA Data
+
+* To download diagnostic WSIs (formatted as .svs files), molecular feature data and other clinical metadata, please refer to the NIH Genomic Data Commons Data Portal and the cBioPortal. WSIs for each cancer type can be downloaded using the GDC Data Transfer Tool.
+
+
+
 ## Cox-based Gene Selection (CGS)
 
 GRAM first reduces genomic noise by identifying survival-associated genes within gene families using univariate Cox proportional-hazards models. This stage is implemented in `utils/make_patient_level.py` and `utils/signature_selection.py`.
